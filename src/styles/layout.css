@@ -1,0 +1,131 @@
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 2px solid #2a2a2a;
+  margin-bottom: 1.25rem;
+}
+
+.app-header__brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.phosphor-title {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--color-phosphor);
+  text-shadow:
+    0 0 10px var(--color-phosphor-glow),
+    0 0 30px rgba(0, 255, 65, 0.1);
+  margin: 0;
+  line-height: 1;
+}
+
+.app-header__sub {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: #555;
+  letter-spacing: 3px;
+  margin-top: 0.25rem;
+}
+
+.app-header__indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.power-led {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #331111;
+  border: 1px solid #444;
+}
+
+.power-led--active {
+  background: #ff3333;
+  box-shadow: 0 0 8px rgba(255, 50, 50, 0.6);
+  animation: led-pulse 1s ease-in-out infinite;
+}
+
+.power-led-label {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: #666;
+  letter-spacing: 2px;
+}
+
+@keyframes led-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.main-panel {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 1.25rem;
+  align-items: start;
+  flex: 1;
+}
+
+.image-panel {
+  aspect-ratio: 5 / 4;
+  background: #050505;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #2a2a2a;
+}
+
+.app-footer {
+  padding: 0.75rem 0;
+  border-top: 1px solid #1a1a1a;
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+.app-footer__text {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: #333;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 800px) {
+  .main-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .image-panel {
+    aspect-ratio: 4 / 3;
+  }
+
+  .phosphor-title {
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+  }
+
+  .app-header__sub {
+    display: none;
+  }
+}

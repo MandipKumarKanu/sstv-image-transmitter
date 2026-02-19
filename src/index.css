@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap');
+
+:root {
+  --color-phosphor: #00ff41;
+  --color-phosphor-dim: #00aa2a;
+  --color-phosphor-glow: rgba(0, 255, 65, 0.4);
+  --color-crt-bg: #0a0a0a;
+  --color-panel-bg: #1a1a1a;
+  --color-panel-border: #333;
+  --color-bezel: #2a2a2a;
+  --color-danger: #ff3333;
+  --color-amber: #ffaa00;
+  --color-amber-glow: rgba(255, 170, 0, 0.5);
+  --font-display: 'VT323', monospace;
+  --font-mono: 'Share Tech Mono', 'Courier New', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-crt-bg);
+  color: var(--color-phosphor);
+  font-family: var(--font-mono);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.phosphor-text {
+  color: var(--color-phosphor);
+  text-shadow:
+    0 0 4px var(--color-phosphor-glow),
+    0 0 12px rgba(0, 255, 65, 0.15);
+}
